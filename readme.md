@@ -13,7 +13,6 @@ flowchart TD
     I -- More Adoption --> C
     F -- Higher Returns --> C
     H -- More dApps & Bots --> C
-    I --> n1["Untitled Node"]
 ```
 
 ## _🌟 Core Idea_
@@ -162,3 +161,6 @@ graph TD
     class CDP,FM,YM,TR,DEF,STX contract
     class BTC,YP,DS external
 ```
+
+
+### committer-now probe
